@@ -1,6 +1,8 @@
 
-# Convert Indian Rupees into US Dollars
+# Currency Conversion Application
 
 def inr_to_usd(inr):
-    usd = inr / 98
-    return usd
+    return inr / 98
+
+def usd_to_inr(usd):
+    return usd * 98
